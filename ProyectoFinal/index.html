@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival Academico</title>
+    <style>
+        *{margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif;}
+         body{
+            font-family: Arial;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        nav{ 
+            background: #fc8888; 
+            padding: 30px; 
+            position: sticky;
+            top:0;
+            
+            display:flex; justify-content:center; gap:8px; padding:12px; flex-wrap:wrap;
+        }
+        nav a{
+            border-radius:8px;
+            padding:8px 14px;
+            background:#a55d5d;
+            color:rgb(255, 255, 255); 
+            text-decoration: none;
+            margin: 0 15px; 
+            font-weight: bold;
+            transition:0.3s;
+        }
+        nav a:hover{
+            background:#ffffff;
+            color:rgb(0, 0, 0); 
+            transform:scale(1.5) rotate(-5deg);
+            
+        }
+        section { 
+            border: 
+            2px solid #ff0000;
+            padding-bottom: 
+            5px;
+            text-align: center;
+        }
+        img{
+            border-radius: 20px;
+            width: 100px;
+        }
+        img:hover{
+            width: 100px;
+            opacity:0.6; transition:0.1s;
+        }
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 15px;
+            text-align: center;
+        }
+        .galeria img{
+            width: 100px; 
+            height: auto;
+            border-radius: 25px;
+        }
+        header{
+            background:#ffabab; 
+            color:white; 
+            text-align:center; 
+            padding:25px 10px;}
+        section{
+            padding:15px 20px;
+            max-width:1000px; 
+            margin:50px auto;
+            background:rgb(114, 49, 47); 
+            box-shadow:0 0 10px #ff7979;
+        }
+        p{
+            font-weight: bold;
+        }
+        .animac{font-size:45px; display:inline-block; animation:latido 1s infinite;}
+  @keyframes latido{0%{transform:scale(1);}50%{transform:scale(1.4);}100%{transform:scale(1);}}
+
+  .animac2{font-size:45px; display:inline-block; animation:boo 1s infinite;}
+  @keyframes boo{0%{transform:rotate(1deg);}50%{transform:rotate(-1deg);}100%{transform:rotate(1deg);}}
+
+  .marco{border:5px double #ffffff;  border-radius:12px;}
+
+@media(max-width:600px){
+  nav{flex-direction:column;align-items:stretch}
+  nav a{max-width:none}
+  .galeria{grid-template-columns:1fr 1fr}
+  .galeria img{height:120px}
+}
+/* TABLET */
+@media(min-width:601px) and (max-width:900px){
+  .galeria{grid-template-columns:repeat(2,1fr)}
+  button{width:auto}
+}
+/* COMPUTADORA */
+@media(min-width:901px){
+  button{width:auto}
+  .galeria{grid-template-columns:repeat(3,1fr)}
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="galeria">
+            <img style="width: 120px;" src="logo.png" alt="Bosque">
+            <img style="width: 500px;" src="festivalacademico.png" alt="Rio">
+        </div>
+    </header>
+    <nav>
+        <a href="#mate">Matematicas</a>
+        <a href="#hispani">Ciencias Naturales</a>
+        <a href="#ing">Ingles</a>
+        <a href="#tec">Tecnologia</a>
+        <a href="#regist">Registro</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfQ1g9jdzgJq4hcxYSOZ56T6bbhPgowDzfw7b_CtJqEl9k--g/viewform?usp=publish-editor">Evaluacion</a>
+    </nav>
+    <section class="marco" style="background-color: #dfdfdf; box-shadow:0 0 10px #424242;">
+    <section  style="background-color: #fc9c99;">
+        <img style="width: 600px;border-radius: 20px; height: auto;" src="preg1.png" alt="¿Que es el festival academico?">
+        <p>El festival academico es una de las oportunidades mas grandes de los estudiantes de demostrar sus talentos ante todos.</p>
+        <p>Este evento representa una oportunidad para fortalecer el aprendizaje, impulsar habilidades y celebrar el esfuerzo académico de nuestra comunidad educativa.</p>
+        <a href="#regist"><i>Dirigirse a Registro</i></a>
+    </section>
+
+    <section  id="mate" class="marco" style="background-color: #ffef9d; box-shadow:0 0 10px #db9231; border: 2px solid #ffbb00;">
+        <img class="animac2" style="width: 600px; height: auto;" src="preg2.png" alt="Seccion de Matematicas">
+        <p>En el festival academico, contamos con la seccion de Matematicas.</p>
+        <p>La seccion de matematicas se concentra en la aplicacion de lo matematico en secciones reales, y su aplicacion para el calculo, y el recuerdo de formulas y aplicacion en tiempos repentinos, asi que si te interesa, ve a registro!</p>
+        <p class="animac">📐➕📏</p>
+        <br>
+        <img src="mate.jpg" style="width: 500px;height: auto;">
+    </section>
+
+    <section class="marco"  id="hispani" style="background-color: #9ddbff; box-shadow:0 0 10px #316ddb;border: 2px solid #0026ff;">
+        <img  style="width: 600px; height: auto;" src="preg3.png" alt="Seccion de Ciencias Naturales">
+        <p>En el festival academico, contamos con la seccion de Ciencias Naturales.</p>
+        <p>La seccion de Ciencas Naturales se concentra en el estudio de los seres vivos para el mejoramiento de nuestras vidas, al igual que el estudio de como podemos utilizar esto a nuestro favor, si esto te interesa, registrate en el lugar de Ciencias!</p>
+        <span class="animac">🧪🧬🧫</span>
+        <br>
+        <img src="ciencias.jpg" style="width: 500px;height: auto;">
+    </section>
+    
+    <section class="marco"  id="ing" style="background-color: #bcff9d; box-shadow:0 0 10px #37db31;border: 2px solid #2bff00;">
+        <img style="width: 600px; height: auto;mask-image: radial-gradient(circle,black 80%, transparent 85%);" src="preg4.png" alt="Seccion de Ingles">
+        <p>En el festival academico, contamos con la seccion de Ingles.</p>
+        <p>La seccion de Ingles se concentra en utilizar el lenguaje del Ingles a tu favor, en divertidas competencias como el Spelling Bee! Una competencia donde deletrean palabras para ganar, si te interesa esta seccion, registrate en la seccion de ingles!</p>
+        <br>
+        <span class="animac">📕📖📗</span>
+        <img src="english.jpg" style="width: 500px;height: auto;">
+    </section>
+
+    <section class="marco"  id="tec" style="background-color: #d09dff; box-shadow:0 0 10px #9d31db;border: 2px solid #8400ff;">
+        <img style="width: 600px; height: auto;" src="preg5.png" alt="Seccion de Tecnologia">
+        <p>En el festival academico, contamos con la seccion de Tecnologia.</p>
+        <p>La seccion de Tecnologia se concentra en utilizar lo que es la tecnologia a nuestro favor, para poder avanzar en los progresos de su utilizacion, y encontrar nuevos usos! Si esta seccion te interesa, registrate en la seccion de tecnologia!</p>
+        <br>
+        <span class="animac">💻🖱️🖥️</span>
+        <br>
+        <img src="tecn.png" style="width: 500px;height: auto;">
+    </section>
+    
+    <section class="marco"  id="regist" style="background-color: #ff9df2; box-shadow:0 0 10px #c748ab;border: 2px solid #ff00ea;">
+        <img style="width: 600px; height: auto;" src="preg6.png" alt="Seccion de Registro">
+        <p>Aqui te puedes registrar si quieres! Solo ingresa tus, nombres, especialidad, y escoge a que te quieres registrar!</p>
+        <br>
+
+         <form style="background-color: rgb(225, 202, 255);" id="formulario" method="post">
+
+        <label for="nombre">Nombres: </label>
+        <input type="text" id="nombre "placeholder="Nombres"> <br>
+         <label for="primerapellido">Apellidos : </label>
+        <input type="text" id="primerapellido" name="primerapellido" placeholder="Apellidos" value=""/>
+        <br>
+        <input type="radio" id="mat" name="fav_language" value="Matematicas">
+        <label for="mat">Matematicas</label><br>
+        <input type="radio" id="cn" name="fav_language" value="Ciencias">
+        <label for="cn">Ciencas Naturales</label><br>
+        <input type="radio" id="ing" name="fav_language" value="Ingles">
+        <label for="ing">Ingles</label><br>
+        <input type="radio" id="tec" name="fav_language" value="Tecnologia">
+        <label for="tec">Tecnologia</label><br>
+        <button type="submit">Enviar</button>
+        </form>
+        <p id="resultado"></p>
+    </section>
+    </section>
+</body>
+</html>
